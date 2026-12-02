@@ -458,5 +458,15 @@
     "max_kw": 11.5,
     "breaker_amps": 60,
     "date": "2026-11-26"
+  },
+  {
+    "ev_name": "Sale Near Me",
+    "slug": "sale-near-me-home-charger-wire-size-calculator",
+    "title": "Sale Near Me Home Charger Calculator: Amps, Wire Size & Charge Time (2026)",
+    "description": "Calculate exact Level 2 charging time (4.7 hrs for 20%–80%), NEC wire gauge (6 AWG Copper THHN in Conduit (or 4 AWG NM-B Romex)), and circuit breaker size (60A) for the Sale Near Me.",
+    "battery_kwh": 82.0,
+    "max_kw": 11.5,
+    "breaker_amps": 60,
+    "date": "2026-12-02"
   }
 ]

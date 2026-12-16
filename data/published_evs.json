@@ -468,5 +468,15 @@
     "max_kw": 11.5,
     "breaker_amps": 60,
     "date": "2026-12-02"
+  },
+  {
+    "ev_name": "Tesla Model Y",
+    "slug": "tesla-model-y-home-charger-wire-size-calculator",
+    "title": "Tesla Model Y Home Charger Calculator: Amps, Wire Size & Charge Time (2026)",
+    "description": "Calculate exact Level 2 charging time, NEC copper wire gauge (AWG), and circuit breaker size for the Tesla Model Y.",
+    "battery_kwh": 82.0,
+    "max_kw": 11.5,
+    "breaker_amps": 60,
+    "date": "2026-12-16"
   }
 ]

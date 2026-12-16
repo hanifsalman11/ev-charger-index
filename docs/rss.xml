@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/ev-charger-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Tesla Model Y Home Charger Calculator: Amps, Wire Size & Charge Time (2026)</title>
+      <link>https://hanifsalman11.github.io/ev-charger-index/tesla-model-y-home-charger-wire-size-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/ev-charger-index/tesla-model-y-home-charger-wire-size-calculator.html</guid>
+      <description>Calculate exact Level 2 charging time, NEC copper wire gauge (AWG), and circuit breaker size for the Tesla Model Y.</description>
+    </item>
+    <item>
       <title>Sale Near Me Home Charger Calculator: Amps, Wire Size & Charge Time (2026)</title>
       <link>https://hanifsalman11.github.io/ev-charger-index/sale-near-me-home-charger-wire-size-calculator.html</link>
       <guid>https://hanifsalman11.github.io/ev-charger-index/sale-near-me-home-charger-wire-size-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/ev-charger-index/volvo-ex30-twin-motor-performance-home-charger-wire-size-calculator.html</link>
       <guid>https://hanifsalman11.github.io/ev-charger-index/volvo-ex30-twin-motor-performance-home-charger-wire-size-calculator.html</guid>
       <description>Calculate exact Level 2 charging time (3.8 hrs for 20%–80%), NEC wire gauge (6 AWG Copper THHN in Conduit (or 4 AWG NM-B Romex)), and circuit breaker size (60A) for the Volvo EX30 Twin Motor Performance.</description>
-    </item>
-    <item>
-      <title>Volkswagen ID.4 Pro S Home Charger Calculator: Amps, Wire Size & Charge Time (2026)</title>
-      <link>https://hanifsalman11.github.io/ev-charger-index/volkswagen-id4-pro-s-home-charger-wire-size-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/ev-charger-index/volkswagen-id4-pro-s-home-charger-wire-size-calculator.html</guid>
-      <description>Calculate exact Level 2 charging time (4.6 hrs for 20%–80%), NEC wire gauge (6 AWG Copper THHN in Conduit (or 4 AWG NM-B Romex)), and circuit breaker size (60A) for the Volkswagen ID.4 Pro S.</description>
     </item>
   </channel>
 </rss>
